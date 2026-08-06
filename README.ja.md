@@ -18,6 +18,20 @@
 
 ---
 
+> [!IMPORTANT]
+> ## 🚀 今後は **SkinGetBE-Rust** をご利用ください
+>
+> **SkinGetBE-Rust** は、このプロジェクトの後継となる新バージョンです。
+>
+> Rustで一から実装し直し、従来版よりも **高速・軽量・安定** した動作を実現しました。
+>
+> **今後の新機能の追加やメンテナンスは SkinGetBE-Rust を中心に行います。**
+>
+> **GitHub:**  
+> https://github.com/androidprod/SkinGetBE-Rust
+
+---
+
 ## 概要
 
 **SkinGetBE** は、Minecraft Bedrock Edition（BE）の通信スタックを C++ で一から実装し、接続してきたクライアントからスキン画像（PNG）を自動的に取得・保存する研究目的のツールです。
