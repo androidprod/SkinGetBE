@@ -18,6 +18,20 @@
 
 ---
 
+> [!IMPORTANT]
+> ## 🚀 Please use **SkinGetBE-Rust** instead
+>
+> **SkinGetBE-Rust** is the successor to this project.
+>
+> It has been completely rewritten in Rust, offering **better performance**, **lower resource usage**, and **improved stability** compared to the original version.
+>
+> **All future features, improvements, and maintenance will be focused on SkinGetBE-Rust.**
+>
+> **GitHub:**  
+> https://github.com/androidprod/SkinGetBE-Rust
+
+---
+
 ## Overview
 
 **SkinGetBE** implements the Minecraft Bedrock Edition network stack in C++ from the ground up — from raw UDP sockets through RakNet handshaking to Bedrock Login packet parsing — and automatically saves connecting clients' skin images as PNG files.
